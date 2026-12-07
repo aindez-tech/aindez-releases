@@ -1,19 +1,19 @@
 {
-    "version": "0.8.2",
+    "version": "0.8.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aindez-tech/aindez-releases/releases/download/v0.8.2/aindez_0.8.2_windows_amd64.zip",
+            "url": "https://github.com/aindez-tech/aindez-releases/releases/download/v0.8.3/aindez_0.8.3_windows_amd64.zip",
             "bin": [
                 "aindez.exe"
             ],
-            "hash": "766a77a20d498801c8a78a8405d551af220d9bbae6c530b1169ae32cc0855744"
+            "hash": "84b71f977684b36bfac2ccee8fe052344cd2d3abb8e8e06e53d85471742dc47b"
         },
         "arm64": {
-            "url": "https://github.com/aindez-tech/aindez-releases/releases/download/v0.8.2/aindez_0.8.2_windows_arm64.zip",
+            "url": "https://github.com/aindez-tech/aindez-releases/releases/download/v0.8.3/aindez_0.8.3_windows_arm64.zip",
             "bin": [
                 "aindez.exe"
             ],
-            "hash": "f02fa60c19dd8ee48c0e39a39df14eea505393c111a2f45f54aa1355e6bcb596"
+            "hash": "927f7e4bffaebcb80b3405e5db948038df42716e09f67f6b9949d24d9eec13dd"
         }
     },
     "homepage": "https://github.com/aindez-tech/aindez-releases",
